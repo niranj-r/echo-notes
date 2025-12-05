@@ -1,0 +1,159 @@
+.sidebar {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-width: 280px;
+  height: fit-content;
+  position: sticky;
+  top: 2rem;
+}
+
+.sidebar-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sidebar-title {
+  color: var(--jade-3);
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: var(--card-bg);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-2px);
+}
+
+.theme-toggle:active {
+  transform: translateY(0);
+}
+
+.theme-icon {
+  font-size: 1.5rem;
+}
+
+.theme-text {
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.sort-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sort-button {
+  padding: 0.875rem 1rem;
+  background: var(--card-bg);
+  border: none;
+  cursor: pointer;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.sort-button:hover {
+  transform: translateY(-2px);
+}
+
+.sort-button:active {
+  transform: translateY(0);
+}
+
+.sort-button.active {
+  background: var(--jade-2);
+  color: white;
+  box-shadow: 
+    inset 3px 3px 6px rgba(0, 0, 0, 0.2),
+    inset -3px -3px 6px rgba(255, 255, 255, 0.1);
+}
+
+.export-button,
+.import-button {
+  padding: 0.875rem 1rem;
+  background: var(--card-bg);
+  border: none;
+  cursor: pointer;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-align: left;
+  transition: all 0.3s ease;
+  margin-bottom: 0.75rem;
+  display: block;
+  width: 100%;
+}
+
+.export-button:last-child,
+.import-button:last-child {
+  margin-bottom: 0;
+}
+
+.export-button:hover,
+.import-button:hover {
+  transform: translateY(-2px);
+  background: var(--jade-1);
+}
+
+.export-button:active,
+.import-button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 1200px) {
+  .sidebar {
+    position: relative;
+    top: 0;
+    min-width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .sidebar-section {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .sort-buttons {
+    flex-direction: row;
+  }
+  
+  .sort-button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    flex-direction: column;
+  }
+  
+  .sidebar-section {
+    width: 100%;
+  }
+  
+  .sort-buttons {
+    flex-direction: column;
+  }
+}

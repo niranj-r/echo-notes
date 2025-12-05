@@ -1,0 +1,130 @@
+/* CSS Variables and Global Styles */
+:root {
+  /* Jade Color Palette */
+  --jade-1: #B7E5BA;
+  --jade-2: #5CA87C;
+  --jade-3: #288760;
+  --jade-4: #1A5140;
+  
+  /* Light Mode */
+  --bg-primary: #e8f5e9;
+  --bg-secondary: #d4edda;
+  --text-primary: #1A5140;
+  --text-secondary: #288760;
+  --shadow-light: rgba(255, 255, 255, 0.9);
+  --shadow-dark: rgba(0, 0, 0, 0.15);
+  --card-bg: #e8f5e9;
+  --input-bg: #e8f5e9;
+  --border-color: rgba(90, 168, 124, 0.2);
+}
+
+[data-theme="dark"] {
+  /* Dark Mode */
+  --bg-primary: #1a2e25;
+  --bg-secondary: #243830;
+  --text-primary: #B7E5BA;
+  --text-secondary: #5CA87C;
+  --shadow-light: rgba(255, 255, 255, 0.05);
+  --shadow-dark: rgba(0, 0, 0, 0.5);
+  --card-bg: #1a2e25;
+  --input-bg: #243830;
+  --border-color: rgba(90, 168, 124, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* Typography */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Neumorphic Utilities */
+.neu-raised {
+  background: var(--card-bg);
+  box-shadow: 
+    8px 8px 16px var(--shadow-dark),
+    -8px -8px 16px var(--shadow-light);
+  border-radius: 20px;
+}
+
+.neu-inset {
+  background: var(--card-bg);
+  box-shadow: 
+    inset 6px 6px 12px var(--shadow-dark),
+    inset -6px -6px 12px var(--shadow-light);
+  border-radius: 20px;
+}
+
+.neu-flat {
+  background: var(--card-bg);
+  box-shadow: 
+    4px 4px 8px var(--shadow-dark),
+    -4px -4px 8px var(--shadow-light);
+  border-radius: 16px;
+}
+
+/* Highlight search terms */
+.highlight {
+  background: var(--jade-1);
+  color: var(--jade-4);
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--jade-2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--jade-3);
+}
